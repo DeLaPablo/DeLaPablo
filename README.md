@@ -1,4 +1,4 @@
-# Hi, I'm Arseny Pavlovich 👋
+# Arseny Pavlovich
 
 **Product Analyst** · SQL · Python · Growth & SEO
 
