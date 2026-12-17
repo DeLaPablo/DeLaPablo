@@ -41,7 +41,3 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/arseny-pavlovich-marketer/)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/delapablo)
-
----
-
-🇷🇺 *Проекты в портфолио описаны на русском языке.*
