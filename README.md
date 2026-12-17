@@ -7,6 +7,14 @@
 - 🤖 I automate routine work with AI and teach teams to do the same.
 - 🎓 Currently studying Product Analytics at Yandex Practicum.
 
+## 📈 Impact
+
+| ×29 | ×61 | 23 → 7 |
+|:---:|:---:|:---:|
+| organic clicks | search impressions | avg. Google position |
+
+<sub>SEO results since I joined the project: Nov 2025 → Nov 2026, Google Search Console.</sub>
+
 ## 🛠 Tools
 
 ![SQL](https://img.shields.io/badge/SQL-025E8C?style=flat)
